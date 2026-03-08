@@ -1,0 +1,41 @@
+\babel@toc {vietnamese}{}\relax 
+\babel@toc {vietnamese}{}\relax 
+\contentsline {chapter}{\numberline {1}PHƯƠNG TRÌNH BẬC 2}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Giải phương trình bậc 2}{1}{section.1.1}%
+\contentsline {subsection}{\numberline {}Phương trình bậc 2}{1}{subsection.1.1.1}%
+\contentsline {subsection}{\numberline {}Phương pháp giải phương trình bậc 2}{1}{subsection.1.1.2}%
+\contentsline {section}{\numberline {1.2}Đồ thị hàm số}{2}{section.1.2}%
+\contentsline {subsection}{\numberline {}Cách vẽ Parabol}{2}{subsection.1.2.1}%
+\contentsline {section}{\numberline {1.3}Định lý Viète}{4}{section.1.3}%
+\contentsline {subsection}{\numberline {}Tổng quan định lý Viète}{4}{subsection.1.3.1}%
+\contentsline {subsection}{\numberline {}Tìm 2 số khi biết tổng và tích của chúng}{5}{subsection.1.3.2}%
+\contentsline {subsection}{\numberline {}Nhẩm nghiệm của phương trình bậc 2}{5}{subsection.1.3.3}%
+\contentsline {section}{Bài tập}{6}{tcb@cnt@Example.7}%
+\contentsline {subsection}{\numberline {}Dạng 1: Giải phương trình bậc 2}{6}{subsection.1.3.4}%
+\contentsline {subsection}{\numberline {}Dạng 2: Vẽ đồ thị Parabol và phương trình hoành độ giao điểm}{6}{subsection.1.3.5}%
+\contentsline {subsection}{\numberline {}Dạng 3: Định lý Viète không chứa tham số}{10}{subsection.1.3.6}%
+\contentsline {chapter}{\numberline {2}TIẾP TUYẾN CỦA ĐƯỜNG TRÒN}{15}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Tiếp tuyến của đường tròn}{15}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Các phương pháp dựng hình}{15}{section.2.2}%
+\contentsline {subsection}{\numberline {}Vẽ tiếp tuyến từ một điểm nằm trên đường tròn}{15}{subsection.2.2.1}%
+\contentsline {subsection}{\numberline {}Vẽ tiếp tuyến từ một điểm nằm ngoài đường tròn}{15}{subsection.2.2.2}%
+\contentsline {section}{\numberline {2.3}Tính chất hai tiếp tuyến cắt nhau}{16}{section.2.3}%
+\contentsline {section}{Bài tập}{18}{figure.caption.6}%
+\contentsline {subsection}{\numberline {}Dạng 1: Chứng minh một đường thẳng là tiếp tuyến}{19}{subsection.2.3.1}%
+\contentsline {chapter}{\numberline {3}TOÁN THỰC TẾ}{21}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Toán chuyển động}{21}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Toán chuyển động có sức cản}{25}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Toán diện tích}{27}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Toán hình khối}{31}{section.3.4}%
+\contentsline {chapter}{\numberline {4}ĐỀ THAM KHẢO}{37}{chapter.4}%
+\contentsline {section}{\numberline {4.1}ĐỀ 1}{37}{section.4.1}%
+\contentsline {section}{\numberline {4.2}ĐỀ 2}{38}{section.4.2}%
+\contentsline {section}{\numberline {4.3}ĐỀ 3}{40}{section.4.3}%
+\contentsline {section}{\numberline {4.4}ĐỀ 4}{41}{section.4.4}%
+\contentsline {section}{\numberline {4.5}ĐỀ 5}{43}{section.4.5}%
+\contentsline {section}{\numberline {4.6}ĐỀ 6}{44}{section.4.6}%
+\contentsline {section}{\numberline {4.7}ĐỀ 7}{46}{section.4.7}%
+\contentsline {section}{\numberline {4.8}ĐỀ 8}{47}{section.4.8}%
+\contentsline {section}{\numberline {4.9}ĐỀ 9}{49}{section.4.9}%
+\contentsline {section}{\numberline {4.10}ĐỀ 10}{50}{section.4.10}%
+\contentsfinish 

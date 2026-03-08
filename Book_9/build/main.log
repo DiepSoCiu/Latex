@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025) (preloaded format=pdflatex 2026.2.16)  3 MAR 2026 23:49
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025) (preloaded format=pdflatex 2026.2.16)  8 MAR 2026 19:18
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1652,7 +1652,7 @@ Package hyperref Info: Option `bookmarksnumbered' set `true' on input line 150.
 LaTeX Font Info:    Trying to load font information for T5+lmr on input line 9.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/lm/t5lmr.fd
 File: t5lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
-) (build/main.aux
+) (build/tmp/main.aux
 Package babel Info: 'vietnamese' activates 'vietnamese' shorthands.
 (babel)             Reported on input line 10.
 )
@@ -1746,7 +1746,7 @@ Package caption Info: hyperref package is loaded.
 Package caption Info: End \AtBeginDocument code.
 \d@snp@extrawidth=\skip144
 Package hyperref Info: Link coloring ON on input line 9.
-(build/main.out) (build/main.out)
+(build/tmp/main.out) (build/tmp/main.out)
 \@outlinefile=\write4
 \openout4 = `main.out'.
 
@@ -1789,7 +1789,7 @@ File: t5upl.fd 2005/08/24 Fontinst v1.929 font definitions for T5/ppl.
 )
 LaTeX Font Info:    Font shape `T5/ppl/bx/n' in size <20.74> not available
 (Font)              Font shape `T5/ppl/b/n' tried instead on input line 17.
- (build/main.toc
+ (build/tmp/main.toc
 LaTeX Font Info:    Font shape `T5/ppl/bx/n' in size <9> not available
 (Font)              Font shape `T5/ppl/b/n' tried instead on input line 3.
 LaTeX Font Info:    Trying to load font information for OML+lmm on input line 4.
@@ -1898,44 +1898,44 @@ l.59 }
 
 
 {/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/tex-gyre/q-t5.enc}{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-t5.enc}{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-ts1.enc}{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-mathit.enc}{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-rm.enc}{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-mathsy.enc}{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-mathex.enc}{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/base/8r.enc}]) (./section/1-2.tex
-<./imgs_themed/C1/1-2/Do_thi_ham_so_bac_2a.pdf, id=213, 87.32625pt x 63.23625pt>
-File: ./imgs_themed/C1/1-2/Do_thi_ham_so_bac_2a.pdf Graphic file (type pdf)
-<use ./imgs_themed/C1/1-2/Do_thi_ham_so_bac_2a.pdf>
-Package pdftex.def Info: ./imgs_themed/C1/1-2/Do_thi_ham_so_bac_2a.pdf  used on input line 10.
+<./imgs/C1/1-2/Do_thi_ham_so_bac_2a.pdf, id=218, 87.32625pt x 63.23625pt>
+File: ./imgs/C1/1-2/Do_thi_ham_so_bac_2a.pdf Graphic file (type pdf)
+<use ./imgs/C1/1-2/Do_thi_ham_so_bac_2a.pdf>
+Package pdftex.def Info: ./imgs/C1/1-2/Do_thi_ham_so_bac_2a.pdf  used on input line 10.
 (pdftex.def)             Requested size: 118.30206pt x 85.67207pt.
-<./imgs_themed/C1/1-2/Do_thi_ham_so_bac_2b.pdf, id=214, 83.31125pt x 50.1875pt>
-File: ./imgs_themed/C1/1-2/Do_thi_ham_so_bac_2b.pdf Graphic file (type pdf)
-<use ./imgs_themed/C1/1-2/Do_thi_ham_so_bac_2b.pdf>
-Package pdftex.def Info: ./imgs_themed/C1/1-2/Do_thi_ham_so_bac_2b.pdf  used on input line 11.
+<./imgs/C1/1-2/Do_thi_ham_so_bac_2b.pdf, id=219, 83.31125pt x 50.1875pt>
+File: ./imgs/C1/1-2/Do_thi_ham_so_bac_2b.pdf Graphic file (type pdf)
+<use ./imgs/C1/1-2/Do_thi_ham_so_bac_2b.pdf>
+Package pdftex.def Info: ./imgs/C1/1-2/Do_thi_ham_so_bac_2b.pdf  used on input line 11.
 (pdftex.def)             Requested size: 118.30206pt x 71.27132pt.
 Package marginnote Info: Margin note 4.1 is on absolute page 5 on input line 72.
 Package marginnote Info: xpos seems to be 78.71596pt on input line 72.
-<./imgs_themed/C1/1-2/Truc_Oxy.pdf, id=215, 123.46124pt x 113.42375pt>
-File: ./imgs_themed/C1/1-2/Truc_Oxy.pdf Graphic file (type pdf)
-<use ./imgs_themed/C1/1-2/Truc_Oxy.pdf>
-Package pdftex.def Info: ./imgs_themed/C1/1-2/Truc_Oxy.pdf  used on input line 72.
+<./imgs/C1/1-2/Truc_Oxy.pdf, id=220, 123.46124pt x 113.42375pt>
+File: ./imgs/C1/1-2/Truc_Oxy.pdf Graphic file (type pdf)
+<use ./imgs/C1/1-2/Truc_Oxy.pdf>
+Package pdftex.def Info: ./imgs/C1/1-2/Truc_Oxy.pdf  used on input line 72.
 (pdftex.def)             Requested size: 154.77365pt x 142.19815pt.
 Package marginnote Info: Margin note 4.2 is on absolute page 5 on input line 72.
 Package marginnote Info: xpos seems to be 78.71596pt on input line 72.
-<./imgs_themed/C1/1-2/Truc_Oxy_co_diem.pdf, id=216, 124.465pt x 113.42375pt>
-File: ./imgs_themed/C1/1-2/Truc_Oxy_co_diem.pdf Graphic file (type pdf)
-<use ./imgs_themed/C1/1-2/Truc_Oxy_co_diem.pdf>
-Package pdftex.def Info: ./imgs_themed/C1/1-2/Truc_Oxy_co_diem.pdf  used on input line 72.
+<./imgs/C1/1-2/Truc_Oxy_co_diem.pdf, id=221, 124.465pt x 113.42375pt>
+File: ./imgs/C1/1-2/Truc_Oxy_co_diem.pdf Graphic file (type pdf)
+<use ./imgs/C1/1-2/Truc_Oxy_co_diem.pdf>
+Package pdftex.def Info: ./imgs/C1/1-2/Truc_Oxy_co_diem.pdf  used on input line 72.
 (pdftex.def)             Requested size: 154.77365pt x 141.05588pt.
-<./imgs_themed/C1/1-2/Parabol_trai.pdf, id=217, 126.4725pt x 129.48375pt>
-File: ./imgs_themed/C1/1-2/Parabol_trai.pdf Graphic file (type pdf)
-<use ./imgs_themed/C1/1-2/Parabol_trai.pdf>
-Package pdftex.def Info: ./imgs_themed/C1/1-2/Parabol_trai.pdf  used on input line 72.
+<./imgs/C1/1-2/Parabol_trai.pdf, id=222, 126.4725pt x 129.48375pt>
+File: ./imgs/C1/1-2/Parabol_trai.pdf Graphic file (type pdf)
+<use ./imgs/C1/1-2/Parabol_trai.pdf>
+Package pdftex.def Info: ./imgs/C1/1-2/Parabol_trai.pdf  used on input line 72.
 (pdftex.def)             Requested size: 92.86513pt x 95.07751pt.
-<./imgs_themed/C1/1-2/Parabol_phai.pdf, id=218, 129.07436pt x 129.0742pt>
-File: ./imgs_themed/C1/1-2/Parabol_phai.pdf Graphic file (type pdf)
-<use ./imgs_themed/C1/1-2/Parabol_phai.pdf>
-Package pdftex.def Info: ./imgs_themed/C1/1-2/Parabol_phai.pdf  used on input line 72.
+<./imgs/C1/1-2/Parabol_phai.pdf, id=223, 129.07436pt x 129.0742pt>
+File: ./imgs/C1/1-2/Parabol_phai.pdf Graphic file (type pdf)
+<use ./imgs/C1/1-2/Parabol_phai.pdf>
+Package pdftex.def Info: ./imgs/C1/1-2/Parabol_phai.pdf  used on input line 72.
 (pdftex.def)             Requested size: 92.86513pt x 92.86638pt.
-<./imgs_themed/C1/1-2/Parabol_full.pdf, id=219, 125.46875pt x 119.44624pt>
-File: ./imgs_themed/C1/1-2/Parabol_full.pdf Graphic file (type pdf)
-<use ./imgs_themed/C1/1-2/Parabol_full.pdf>
-Package pdftex.def Info: ./imgs_themed/C1/1-2/Parabol_full.pdf  used on input line 72.
+<./imgs/C1/1-2/Parabol_full.pdf, id=224, 125.46875pt x 119.44624pt>
+File: ./imgs/C1/1-2/Parabol_full.pdf Graphic file (type pdf)
+<use ./imgs/C1/1-2/Parabol_full.pdf>
+Package pdftex.def Info: ./imgs/C1/1-2/Parabol_full.pdf  used on input line 72.
 (pdftex.def)             Requested size: 92.86513pt x 88.41252pt.
 Package marginnote Info: Margin note 4.3 is on absolute page 5 on input line 72.
 Package marginnote Info: xpos seems to be 78.71596pt on input line 72.
@@ -1950,13 +1950,13 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.2}) has b
 <to be read again> 
                    \relax 
 l.72 }
-       [2 <./imgs_themed/C1/1-2/Do_thi_ham_so_bac_2a.pdf> <./imgs_themed/C1/1-2/Do_thi_ham_so_bac_2b.pdf>]) (./section/1-3.tex [3 <./imgs_themed/C1/1-2/Truc_Oxy.pdf> <./imgs_themed/C1/1-2/Truc_Oxy_co_diem.pdf> <./imgs_themed/C1/1-2/Parabol_trai.pdf> <./imgs_themed/C1/1-2/Parabol_phai.pdf> <./imgs_themed/C1/1-2/Parabol_full.pdf>]
-<./imgs_themed/C1/1-3/Francois_Viete.jpg, id=271, 501.875pt x 786.94pt>
-File: ./imgs_themed/C1/1-3/Francois_Viete.jpg Graphic file (type jpg)
-<use ./imgs_themed/C1/1-3/Francois_Viete.jpg>
-Package pdftex.def Info: ./imgs_themed/C1/1-3/Francois_Viete.jpg  used on input line 9.
+       [2 <./imgs/C1/1-2/Do_thi_ham_so_bac_2a.pdf> <./imgs/C1/1-2/Do_thi_ham_so_bac_2b.pdf>]) (./section/1-3.tex [3 <./imgs/C1/1-2/Truc_Oxy.pdf> <./imgs/C1/1-2/Truc_Oxy_co_diem.pdf> <./imgs/C1/1-2/Parabol_trai.pdf> <./imgs/C1/1-2/Parabol_phai.pdf> <./imgs/C1/1-2/Parabol_full.pdf>]
+<./imgs/C1/1-3/Francois_Viete.jpg, id=276, 501.875pt x 786.94pt>
+File: ./imgs/C1/1-3/Francois_Viete.jpg Graphic file (type jpg)
+<use ./imgs/C1/1-3/Francois_Viete.jpg>
+Package pdftex.def Info: ./imgs/C1/1-3/Francois_Viete.jpg  used on input line 9.
 (pdftex.def)             Requested size: 106.599pt x 167.14749pt.
- [4 <./imgs_themed/C1/1-3/Francois_Viete.jpg>]) (./section/baitap1.tex [5]
+ [4 <./imgs/C1/1-3/Francois_Viete.jpg>]) (./section/baitap1.tex [5]
 LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <8> on input line 50.
 LaTeX Font Info:    External font `lmex10' loaded for size
@@ -1981,57 +1981,57 @@ Overfull \hbox (5.20166pt too wide) in paragraph at lines 35--35
  []
 
 (./section/2-1.tex) (./section/2-2.tex
-<./imgs_themed/C2/2-2/vetieptuyen1.pdf, id=442, 338.26375pt x 81.30376pt>
-File: ./imgs_themed/C2/2-2/vetieptuyen1.pdf Graphic file (type pdf)
-<use ./imgs_themed/C2/2-2/vetieptuyen1.pdf>
-Package pdftex.def Info: ./imgs_themed/C2/2-2/vetieptuyen1.pdf  used on input line 6.
+<./imgs/C2/2-2/vetieptuyen1.pdf, id=447, 338.26375pt x 81.30376pt>
+File: ./imgs/C2/2-2/vetieptuyen1.pdf Graphic file (type pdf)
+<use ./imgs/C2/2-2/vetieptuyen1.pdf>
+Package pdftex.def Info: ./imgs/C2/2-2/vetieptuyen1.pdf  used on input line 6.
 (pdftex.def)             Requested size: 338.0pt x 81.24275pt.
-<./imgs_themed/C2/2-2/vetieptuyen2.pdf, id=443, 329.23pt x 78.2925pt>
-File: ./imgs_themed/C2/2-2/vetieptuyen2.pdf Graphic file (type pdf)
-<use ./imgs_themed/C2/2-2/vetieptuyen2.pdf>
-Package pdftex.def Info: ./imgs_themed/C2/2-2/vetieptuyen2.pdf  used on input line 13.
+<./imgs/C2/2-2/vetieptuyen2.pdf, id=448, 329.23pt x 78.2925pt>
+File: ./imgs/C2/2-2/vetieptuyen2.pdf Graphic file (type pdf)
+<use ./imgs/C2/2-2/vetieptuyen2.pdf>
+Package pdftex.def Info: ./imgs/C2/2-2/vetieptuyen2.pdf  used on input line 13.
 (pdftex.def)             Requested size: 338.0pt x 80.38052pt.
- [15 <./imgs_themed/C2/2-2/vetieptuyen1.pdf> <./imgs_themed/C2/2-2/vetieptuyen2.pdf>]) (./section/2-3.tex
-<./imgs_themed/C2/2-3/tinh_chat_hai_tiep_tuyen_cat_nhau.pdf, id=461, 335.77846pt x 217.9091pt>
-File: ./imgs_themed/C2/2-3/tinh_chat_hai_tiep_tuyen_cat_nhau.pdf Graphic file (type pdf)
-<use ./imgs_themed/C2/2-3/tinh_chat_hai_tiep_tuyen_cat_nhau.pdf>
-Package pdftex.def Info: ./imgs_themed/C2/2-3/tinh_chat_hai_tiep_tuyen_cat_nhau.pdf  used on input line 11.
+ [15 <./imgs/C2/2-2/vetieptuyen1.pdf> <./imgs/C2/2-2/vetieptuyen2.pdf>]) (./section/2-3.tex
+<./imgs/C2/2-3/tinh_chat_hai_tiep_tuyen_cat_nhau.pdf, id=466, 335.77846pt x 217.9091pt>
+File: ./imgs/C2/2-3/tinh_chat_hai_tiep_tuyen_cat_nhau.pdf Graphic file (type pdf)
+<use ./imgs/C2/2-3/tinh_chat_hai_tiep_tuyen_cat_nhau.pdf>
+Package pdftex.def Info: ./imgs/C2/2-3/tinh_chat_hai_tiep_tuyen_cat_nhau.pdf  used on input line 11.
 (pdftex.def)             Requested size: 147.599pt x 95.7872pt.
- [16 <./imgs_themed/C2/2-3/tinh_chat_hai_tiep_tuyen_cat_nhau.pdf>]
-<./imgs_themed/C2/2-3/vi_du_1.pdf, id=477, 1766.36511pt x 1141.37819pt>
-File: ./imgs_themed/C2/2-3/vi_du_1.pdf Graphic file (type pdf)
-<use ./imgs_themed/C2/2-3/vi_du_1.pdf>
-Package pdftex.def Info: ./imgs_themed/C2/2-3/vi_du_1.pdf  used on input line 75.
+ [16 <./imgs/C2/2-3/tinh_chat_hai_tiep_tuyen_cat_nhau.pdf>]
+<./imgs/C2/2-3/vi_du_1.pdf, id=482, 1766.36511pt x 1141.37819pt>
+File: ./imgs/C2/2-3/vi_du_1.pdf Graphic file (type pdf)
+<use ./imgs/C2/2-3/vi_du_1.pdf>
+Package pdftex.def Info: ./imgs/C2/2-3/vi_du_1.pdf  used on input line 75.
 (pdftex.def)             Requested size: 131.2005pt x 84.7637pt.
-) (./section/baitap2.tex [17 <./imgs_themed/C2/2-3/vi_du_1.pdf>]
-<./imgs_themed/C2/baitap/Bai1.pdf, id=486, 215.11366pt x 163.01823pt>
-File: ./imgs_themed/C2/baitap/Bai1.pdf Graphic file (type pdf)
-<use ./imgs_themed/C2/baitap/Bai1.pdf>
-Package pdftex.def Info: ./imgs_themed/C2/baitap/Bai1.pdf  used on input line 23.
+) (./section/baitap2.tex [17 <./imgs/C2/2-3/vi_du_1.pdf>]
+<./imgs/C2/baitap/Bai1.pdf, id=491, 215.11366pt x 163.01823pt>
+File: ./imgs/C2/baitap/Bai1.pdf Graphic file (type pdf)
+<use ./imgs/C2/baitap/Bai1.pdf>
+Package pdftex.def Info: ./imgs/C2/baitap/Bai1.pdf  used on input line 23.
 (pdftex.def)             Requested size: 114.7995pt x 86.99872pt.
-<./imgs_themed/C2/baitap/Bai2.pdf, id=487, 287.55128pt x 180.7834pt>
-File: ./imgs_themed/C2/baitap/Bai2.pdf Graphic file (type pdf)
-<use ./imgs_themed/C2/baitap/Bai2.pdf>
-Package pdftex.def Info: ./imgs_themed/C2/baitap/Bai2.pdf  used on input line 39.
+<./imgs/C2/baitap/Bai2.pdf, id=492, 287.55128pt x 180.7834pt>
+File: ./imgs/C2/baitap/Bai2.pdf Graphic file (type pdf)
+<use ./imgs/C2/baitap/Bai2.pdf>
+Package pdftex.def Info: ./imgs/C2/baitap/Bai2.pdf  used on input line 39.
 (pdftex.def)             Requested size: 131.2005pt x 82.48553pt.
-<./imgs_themed/C2/baitap/Bai3.pdf, id=488, 311.026pt x 178.22183pt>
-File: ./imgs_themed/C2/baitap/Bai3.pdf Graphic file (type pdf)
-<use ./imgs_themed/C2/baitap/Bai3.pdf>
-Package pdftex.def Info: ./imgs_themed/C2/baitap/Bai3.pdf  used on input line 54.
+<./imgs/C2/baitap/Bai3.pdf, id=493, 311.026pt x 178.22183pt>
+File: ./imgs/C2/baitap/Bai3.pdf Graphic file (type pdf)
+<use ./imgs/C2/baitap/Bai3.pdf>
+Package pdftex.def Info: ./imgs/C2/baitap/Bai3.pdf  used on input line 54.
 (pdftex.def)             Requested size: 131.2005pt x 75.1817pt.
-<./imgs_themed/C2/baitap/Bai4.pdf, id=489, 294.09875pt x 211.79124pt>
-File: ./imgs_themed/C2/baitap/Bai4.pdf Graphic file (type pdf)
-<use ./imgs_themed/C2/baitap/Bai4.pdf>
-Package pdftex.def Info: ./imgs_themed/C2/baitap/Bai4.pdf  used on input line 71.
+<./imgs/C2/baitap/Bai4.pdf, id=494, 294.09875pt x 211.79124pt>
+File: ./imgs/C2/baitap/Bai4.pdf Graphic file (type pdf)
+<use ./imgs/C2/baitap/Bai4.pdf>
+Package pdftex.def Info: ./imgs/C2/baitap/Bai4.pdf  used on input line 71.
 (pdftex.def)             Requested size: 114.7995pt x 82.66934pt.
-<./imgs_themed/C2/baitap/Bai5.pdf, id=490, 365.365pt x 292.09125pt>
-File: ./imgs_themed/C2/baitap/Bai5.pdf Graphic file (type pdf)
-<use ./imgs_themed/C2/baitap/Bai5.pdf>
-Package pdftex.def Info: ./imgs_themed/C2/baitap/Bai5.pdf  used on input line 88.
+<./imgs/C2/baitap/Bai5.pdf, id=495, 365.365pt x 292.09125pt>
+File: ./imgs/C2/baitap/Bai5.pdf Graphic file (type pdf)
+<use ./imgs/C2/baitap/Bai5.pdf>
+Package pdftex.def Info: ./imgs/C2/baitap/Bai5.pdf  used on input line 88.
 (pdftex.def)             Requested size: 131.2005pt x 104.88535pt.
  [18
 
- <./imgs_themed/C2/baitap/Bai1.pdf> <./imgs_themed/C2/baitap/Bai2.pdf> <./imgs_themed/C2/baitap/Bai3.pdf> <./imgs_themed/C2/baitap/Bai4.pdf> <./imgs_themed/C2/baitap/Bai5.pdf>] [19]) [20]
+ <./imgs/C2/baitap/Bai1.pdf> <./imgs/C2/baitap/Bai2.pdf> <./imgs/C2/baitap/Bai3.pdf> <./imgs/C2/baitap/Bai4.pdf> <./imgs/C2/baitap/Bai5.pdf>] [19]) [20]
 Ch\uhorn \ohorn ng 3.
 
 Overfull \hbox (5.20166pt too wide) in paragraph at lines 43--43
@@ -2041,257 +2041,257 @@ Overfull \hbox (5.20166pt too wide) in paragraph at lines 43--43
 (./section/3-1.tex [21
 
 ] [22] [23]
-<./imgs_themed/C3/3-1/HCM25256.pdf, id=580, 146.5475pt x 152.57pt>
-File: ./imgs_themed/C3/3-1/HCM25256.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-1/HCM25256.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-1/HCM25256.pdf  used on input line 121.
+<./imgs/C3/3-1/HCM25256.pdf, id=585, 146.5475pt x 152.57pt>
+File: ./imgs/C3/3-1/HCM25256.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-1/HCM25256.pdf>
+Package pdftex.def Info: ./imgs/C3/3-1/HCM25256.pdf  used on input line 121.
 (pdftex.def)             Requested size: 114.7995pt x 119.51628pt.
-<./imgs_themed/C3/3-1/BRVT1920.pdf, id=581, 213.79875pt x 105.39375pt>
-File: ./imgs_themed/C3/3-1/BRVT1920.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-1/BRVT1920.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-1/BRVT1920.pdf  used on input line 140.
+<./imgs/C3/3-1/BRVT1920.pdf, id=586, 213.79875pt x 105.39375pt>
+File: ./imgs/C3/3-1/BRVT1920.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-1/BRVT1920.pdf>
+Package pdftex.def Info: ./imgs/C3/3-1/BRVT1920.pdf  used on input line 140.
 (pdftex.def)             Requested size: 164.0pt x 80.84465pt.
- [24 <./imgs_themed/C3/3-1/HCM25256.pdf> <./imgs_themed/C3/3-1/BRVT1920.pdf>]
-<./imgs_themed/C3/3-1/quangtruong.pdf, id=605, 175.65625pt x 196.735pt>
-File: ./imgs_themed/C3/3-1/quangtruong.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-1/quangtruong.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-1/quangtruong.pdf  used on input line 191.
+ [24 <./imgs/C3/3-1/HCM25256.pdf> <./imgs/C3/3-1/BRVT1920.pdf>]
+<./imgs/C3/3-1/quangtruong.pdf, id=610, 175.65625pt x 196.735pt>
+File: ./imgs/C3/3-1/quangtruong.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-1/quangtruong.pdf>
+Package pdftex.def Info: ./imgs/C3/3-1/quangtruong.pdf  used on input line 191.
 (pdftex.def)             Requested size: 114.7995pt x 128.57866pt.
-<./imgs_themed/C3/3-1/maybay.pdf, id=606, 254.9525pt x 189.70876pt>
-File: ./imgs_themed/C3/3-1/maybay.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-1/maybay.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-1/maybay.pdf  used on input line 208.
+<./imgs/C3/3-1/maybay.pdf, id=611, 254.9525pt x 189.70876pt>
+File: ./imgs/C3/3-1/maybay.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-1/maybay.pdf>
+Package pdftex.def Info: ./imgs/C3/3-1/maybay.pdf  used on input line 208.
 (pdftex.def)             Requested size: 131.2005pt x 97.63017pt.
-<./imgs_themed/C3/3-1/chunhat.pdf, id=607, 192.72pt x 122.4575pt>
-File: ./imgs_themed/C3/3-1/chunhat.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-1/chunhat.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-1/chunhat.pdf  used on input line 227.
+<./imgs/C3/3-1/chunhat.pdf, id=612, 192.72pt x 122.4575pt>
+File: ./imgs/C3/3-1/chunhat.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-1/chunhat.pdf>
+Package pdftex.def Info: ./imgs/C3/3-1/chunhat.pdf  used on input line 227.
 (pdftex.def)             Requested size: 114.7995pt x 72.94438pt.
-) (./section/3-2.tex [25 <./imgs_themed/C3/3-1/quangtruong.pdf> <./imgs_themed/C3/3-1/maybay.pdf> <./imgs_themed/C3/3-1/chunhat.pdf>]) (./section/3-3.tex [26]
-<./imgs_themed/C3/3-3/vanhkhuyen.pdf, id=646, 162.6075pt x 161.60374pt>
-File: ./imgs_themed/C3/3-3/vanhkhuyen.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-3/vanhkhuyen.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-3/vanhkhuyen.pdf  used on input line 88.
+) (./section/3-2.tex [25 <./imgs/C3/3-1/quangtruong.pdf> <./imgs/C3/3-1/maybay.pdf> <./imgs/C3/3-1/chunhat.pdf>]) (./section/3-3.tex [26]
+<./imgs/C3/3-3/vanhkhuyen.pdf, id=651, 162.6075pt x 161.60374pt>
+File: ./imgs/C3/3-3/vanhkhuyen.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-3/vanhkhuyen.pdf>
+Package pdftex.def Info: ./imgs/C3/3-3/vanhkhuyen.pdf  used on input line 88.
 (pdftex.def)             Requested size: 98.401pt x 97.79645pt.
-<./imgs_themed/C3/3-3/hinhquat.pdf, id=647, 161.60374pt x 160.6pt>
-File: ./imgs_themed/C3/3-3/hinhquat.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-3/hinhquat.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-3/hinhquat.pdf  used on input line 95.
+<./imgs/C3/3-3/hinhquat.pdf, id=652, 161.60374pt x 160.6pt>
+File: ./imgs/C3/3-3/hinhquat.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-3/hinhquat.pdf>
+Package pdftex.def Info: ./imgs/C3/3-3/hinhquat.pdf  used on input line 95.
 (pdftex.def)             Requested size: 98.401pt x 97.7894pt.
-<./imgs_themed/C3/3-3/vienphan.pdf, id=648, 161.60374pt x 160.6pt>
-File: ./imgs_themed/C3/3-3/vienphan.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-3/vienphan.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-3/vienphan.pdf  used on input line 102.
+<./imgs/C3/3-3/vienphan.pdf, id=653, 161.60374pt x 160.6pt>
+File: ./imgs/C3/3-3/vienphan.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-3/vienphan.pdf>
+Package pdftex.def Info: ./imgs/C3/3-3/vienphan.pdf  used on input line 102.
 (pdftex.def)             Requested size: 98.401pt x 97.7894pt.
- [27 <./imgs_themed/C3/3-3/vanhkhuyen.pdf> <./imgs_themed/C3/3-3/hinhquat.pdf> <./imgs_themed/C3/3-3/vienphan.pdf>]
-<./imgs_themed/C3/3-3/BT2526.pdf, id=665, 156.585pt x 104.39pt>
-File: ./imgs_themed/C3/3-3/BT2526.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-3/BT2526.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-3/BT2526.pdf  used on input line 124.
+ [27 <./imgs/C3/3-3/vanhkhuyen.pdf> <./imgs/C3/3-3/hinhquat.pdf> <./imgs/C3/3-3/vienphan.pdf>]
+<./imgs/C3/3-3/BT2526.pdf, id=670, 156.585pt x 104.39pt>
+File: ./imgs/C3/3-3/BT2526.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-3/BT2526.pdf>
+Package pdftex.def Info: ./imgs/C3/3-3/BT2526.pdf  used on input line 124.
 (pdftex.def)             Requested size: 114.7995pt x 76.53535pt.
-<./imgs_themed/C3/3-3/BTH2223.pdf, id=666, 1171.37625pt x 339.2675pt>
-File: ./imgs_themed/C3/3-3/BTH2223.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-3/BTH2223.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-3/BTH2223.pdf  used on input line 136.
+<./imgs/C3/3-3/BTH2223.pdf, id=671, 1171.37625pt x 339.2675pt>
+File: ./imgs/C3/3-3/BTH2223.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-3/BTH2223.pdf>
+Package pdftex.def Info: ./imgs/C3/3-3/BTH2223.pdf  used on input line 136.
 (pdftex.def)             Requested size: 164.0pt x 47.49712pt.
-<./imgs_themed/C3/3-3/BTH2324.pdf, id=667, 57.21375pt x 57.21375pt>
-File: ./imgs_themed/C3/3-3/BTH2324.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-3/BTH2324.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-3/BTH2324.pdf  used on input line 148.
+<./imgs/C3/3-3/BTH2324.pdf, id=672, 57.21375pt x 57.21375pt>
+File: ./imgs/C3/3-3/BTH2324.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-3/BTH2324.pdf>
+Package pdftex.def Info: ./imgs/C3/3-3/BTH2324.pdf  used on input line 148.
 (pdftex.def)             Requested size: 98.401pt x 98.40482pt.
-<./imgs_themed/C3/3-3/PY2526.pdf, id=668, 347.2975pt x 216.81pt>
-File: ./imgs_themed/C3/3-3/PY2526.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-3/PY2526.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-3/PY2526.pdf  used on input line 159.
+<./imgs/C3/3-3/PY2526.pdf, id=673, 347.2975pt x 216.81pt>
+File: ./imgs/C3/3-3/PY2526.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-3/PY2526.pdf>
+Package pdftex.def Info: ./imgs/C3/3-3/PY2526.pdf  used on input line 159.
 (pdftex.def)             Requested size: 131.2005pt x 81.90895pt.
-<./imgs_themed/C3/3-3/PY2324.pdf, id=669, 275.0275pt x 138.5175pt>
-File: ./imgs_themed/C3/3-3/PY2324.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-3/PY2324.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-3/PY2324.pdf  used on input line 171.
+<./imgs/C3/3-3/PY2324.pdf, id=674, 275.0275pt x 138.5175pt>
+File: ./imgs/C3/3-3/PY2324.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-3/PY2324.pdf>
+Package pdftex.def Info: ./imgs/C3/3-3/PY2324.pdf  used on input line 171.
 (pdftex.def)             Requested size: 131.2005pt x 66.07971pt.
-<./imgs_themed/C3/3-3/QN1920.pdf, id=670, 227.85126pt x 223.83624pt>
-File: ./imgs_themed/C3/3-3/QN1920.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-3/QN1920.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-3/QN1920.pdf  used on input line 183.
+<./imgs/C3/3-3/QN1920.pdf, id=675, 227.85126pt x 223.83624pt>
+File: ./imgs/C3/3-3/QN1920.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-3/QN1920.pdf>
+Package pdftex.def Info: ./imgs/C3/3-3/QN1920.pdf  used on input line 183.
 (pdftex.def)             Requested size: 98.401pt x 96.6678pt.
- [28 <./imgs_themed/C3/3-3/BT2526.pdf> <./imgs_themed/C3/3-3/BTH2223.pdf> <./imgs_themed/C3/3-3/BTH2324.pdf> <./imgs_themed/C3/3-3/PY2526.pdf> <./imgs_themed/C3/3-3/PY2324.pdf> <./imgs_themed/C3/3-3/QN1920.pdf>]
-<./imgs_themed/C3/3-3/HCM2526.pdf, id=709, 497.86pt x 259.97125pt>
-File: ./imgs_themed/C3/3-3/HCM2526.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-3/HCM2526.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-3/HCM2526.pdf  used on input line 210.
+ [28 <./imgs/C3/3-3/BT2526.pdf> <./imgs/C3/3-3/BTH2223.pdf> <./imgs/C3/3-3/BTH2324.pdf> <./imgs/C3/3-3/PY2526.pdf> <./imgs/C3/3-3/PY2324.pdf> <./imgs/C3/3-3/QN1920.pdf>]
+<./imgs/C3/3-3/HCM2526.pdf, id=714, 497.86pt x 259.97125pt>
+File: ./imgs/C3/3-3/HCM2526.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-3/HCM2526.pdf>
+Package pdftex.def Info: ./imgs/C3/3-3/HCM2526.pdf  used on input line 210.
 (pdftex.def)             Requested size: 164.0pt x 85.63606pt.
-<./imgs_themed/C3/3-3/HCM2425.pdf, id=710, 2200.22pt x 1285.80376pt>
-File: ./imgs_themed/C3/3-3/HCM2425.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-3/HCM2425.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-3/HCM2425.pdf  used on input line 228.
+<./imgs/C3/3-3/HCM2425.pdf, id=715, 2200.22pt x 1285.80376pt>
+File: ./imgs/C3/3-3/HCM2425.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-3/HCM2425.pdf>
+Package pdftex.def Info: ./imgs/C3/3-3/HCM2425.pdf  used on input line 228.
 (pdftex.def)             Requested size: 164.0pt x 95.8229pt.
-<./imgs_themed/C3/3-3/HY2425.pdf, id=711, 146.5475pt x 138.5175pt>
-File: ./imgs_themed/C3/3-3/HY2425.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-3/HY2425.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-3/HY2425.pdf  used on input line 240.
+<./imgs/C3/3-3/HY2425.pdf, id=716, 146.5475pt x 138.5175pt>
+File: ./imgs/C3/3-3/HY2425.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-3/HY2425.pdf>
+Package pdftex.def Info: ./imgs/C3/3-3/HY2425.pdf  used on input line 240.
 (pdftex.def)             Requested size: 98.401pt x 93.00914pt.
-<./imgs_themed/C3/3-3/QN2526.pdf, id=712, 157.58875pt x 68.255pt>
-File: ./imgs_themed/C3/3-3/QN2526.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-3/QN2526.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-3/QN2526.pdf  used on input line 252.
+<./imgs/C3/3-3/QN2526.pdf, id=717, 157.58875pt x 68.255pt>
+File: ./imgs/C3/3-3/QN2526.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-3/QN2526.pdf>
+Package pdftex.def Info: ./imgs/C3/3-3/QN2526.pdf  used on input line 252.
 (pdftex.def)             Requested size: 164.0pt x 71.03558pt.
-<./imgs_themed/C3/3-3/NB2526.pdf, id=713, 122.4575pt x 87.32625pt>
-File: ./imgs_themed/C3/3-3/NB2526.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-3/NB2526.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-3/NB2526.pdf  used on input line 264.
+<./imgs/C3/3-3/NB2526.pdf, id=718, 122.4575pt x 87.32625pt>
+File: ./imgs/C3/3-3/NB2526.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-3/NB2526.pdf>
+Package pdftex.def Info: ./imgs/C3/3-3/NB2526.pdf  used on input line 264.
 (pdftex.def)             Requested size: 131.2005pt x 93.56342pt.
-<./imgs_themed/C3/3-3/TK1.pdf, id=714, 161.60374pt x 179.67125pt>
-File: ./imgs_themed/C3/3-3/TK1.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-3/TK1.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-3/TK1.pdf  used on input line 276.
+<./imgs/C3/3-3/TK1.pdf, id=719, 161.60374pt x 179.67125pt>
+File: ./imgs/C3/3-3/TK1.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-3/TK1.pdf>
+Package pdftex.def Info: ./imgs/C3/3-3/TK1.pdf  used on input line 276.
 (pdftex.def)             Requested size: 114.7995pt x 127.63326pt.
- [29 <./imgs_themed/C3/3-3/HCM2526.pdf> <./imgs_themed/C3/3-3/HCM2425.pdf> <./imgs_themed/C3/3-3/HY2425.pdf> <./imgs_themed/C3/3-3/QN2526.pdf> <./imgs_themed/C3/3-3/NB2526.pdf> <./imgs_themed/C3/3-3/TK1.pdf>]
-<./imgs_themed/C3/3-3/TK2.pdf, id=755, 90.3375pt x 86.3225pt>
-File: ./imgs_themed/C3/3-3/TK2.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-3/TK2.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-3/TK2.pdf  used on input line 288.
+ [29 <./imgs/C3/3-3/HCM2526.pdf> <./imgs/C3/3-3/HCM2425.pdf> <./imgs/C3/3-3/HY2425.pdf> <./imgs/C3/3-3/QN2526.pdf> <./imgs/C3/3-3/NB2526.pdf> <./imgs/C3/3-3/TK1.pdf>]
+<./imgs/C3/3-3/TK2.pdf, id=760, 90.3375pt x 86.3225pt>
+File: ./imgs/C3/3-3/TK2.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-3/TK2.pdf>
+Package pdftex.def Info: ./imgs/C3/3-3/TK2.pdf  used on input line 288.
 (pdftex.def)             Requested size: 114.7995pt x 109.69814pt.
-<./imgs_themed/C3/3-3/manhdat.pdf, id=756, 165.61874pt x 110.4125pt>
-File: ./imgs_themed/C3/3-3/manhdat.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-3/manhdat.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-3/manhdat.pdf  used on input line 308.
+<./imgs/C3/3-3/manhdat.pdf, id=761, 165.61874pt x 110.4125pt>
+File: ./imgs/C3/3-3/manhdat.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-3/manhdat.pdf>
+Package pdftex.def Info: ./imgs/C3/3-3/manhdat.pdf  used on input line 308.
 (pdftex.def)             Requested size: 147.599pt x 98.40326pt.
-<./imgs_themed/C3/3-3/tron.pdf, id=757, 129.48375pt x 90.3375pt>
-File: ./imgs_themed/C3/3-3/tron.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-3/tron.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-3/tron.pdf  used on input line 326.
+<./imgs/C3/3-3/tron.pdf, id=762, 129.48375pt x 90.3375pt>
+File: ./imgs/C3/3-3/tron.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-3/tron.pdf>
+Package pdftex.def Info: ./imgs/C3/3-3/tron.pdf  used on input line 326.
 (pdftex.def)             Requested size: 131.2005pt x 91.54477pt.
-<./imgs_themed/C3/3-3/TK3.pdf, id=758, 788.9475pt x 788.9475pt>
-File: ./imgs_themed/C3/3-3/TK3.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-3/TK3.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-3/TK3.pdf  used on input line 344.
+<./imgs/C3/3-3/TK3.pdf, id=763, 788.9475pt x 788.9475pt>
+File: ./imgs/C3/3-3/TK3.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-3/TK3.pdf>
+Package pdftex.def Info: ./imgs/C3/3-3/TK3.pdf  used on input line 344.
 (pdftex.def)             Requested size: 98.401pt x 98.38947pt.
-) (./section/3-4.tex [30 <./imgs_themed/C3/3-3/TK2.pdf> <./imgs_themed/C3/3-3/manhdat.pdf> <./imgs_themed/C3/3-3/tron.pdf> <./imgs_themed/C3/3-3/TK3.pdf>]
-<./imgs_themed/C3/3-4/hinh_tru.pdf, id=790, 314.17375pt x 348.30125pt>
-File: ./imgs_themed/C3/3-4/hinh_tru.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-4/hinh_tru.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-4/hinh_tru.pdf  used on input line 48.
+) (./section/3-4.tex [30 <./imgs/C3/3-3/TK2.pdf> <./imgs/C3/3-3/manhdat.pdf> <./imgs/C3/3-3/tron.pdf> <./imgs/C3/3-3/TK3.pdf>]
+<./imgs/C3/3-4/hinh_tru.pdf, id=795, 314.17375pt x 348.30125pt>
+File: ./imgs/C3/3-4/hinh_tru.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-4/hinh_tru.pdf>
+Package pdftex.def Info: ./imgs/C3/3-4/hinh_tru.pdf  used on input line 48.
 (pdftex.def)             Requested size: 98.401pt x 109.08835pt.
-<./imgs_themed/C3/3-4/hinh_non.pdf, id=791, 308.15125pt x 292.09125pt>
-File: ./imgs_themed/C3/3-4/hinh_non.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-4/hinh_non.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-4/hinh_non.pdf  used on input line 55.
+<./imgs/C3/3-4/hinh_non.pdf, id=796, 308.15125pt x 292.09125pt>
+File: ./imgs/C3/3-4/hinh_non.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-4/hinh_non.pdf>
+Package pdftex.def Info: ./imgs/C3/3-4/hinh_non.pdf  used on input line 55.
 (pdftex.def)             Requested size: 98.401pt x 93.27054pt.
-<./imgs_themed/C3/3-4/hinh_cau.pdf, id=792, 309.155pt x 306.14375pt>
-File: ./imgs_themed/C3/3-4/hinh_cau.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-4/hinh_cau.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-4/hinh_cau.pdf  used on input line 62.
+<./imgs/C3/3-4/hinh_cau.pdf, id=797, 309.155pt x 306.14375pt>
+File: ./imgs/C3/3-4/hinh_cau.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-4/hinh_cau.pdf>
+Package pdftex.def Info: ./imgs/C3/3-4/hinh_cau.pdf  used on input line 62.
 (pdftex.def)             Requested size: 98.401pt x 97.44012pt.
-<./imgs_themed/C3/3-4/hop_cn.pdf, id=793, 413.545pt x 310.15875pt>
-File: ./imgs_themed/C3/3-4/hop_cn.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-4/hop_cn.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-4/hop_cn.pdf  used on input line 69.
+<./imgs/C3/3-4/hop_cn.pdf, id=798, 413.545pt x 310.15875pt>
+File: ./imgs/C3/3-4/hop_cn.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-4/hop_cn.pdf>
+Package pdftex.def Info: ./imgs/C3/3-4/hop_cn.pdf  used on input line 69.
 (pdftex.def)             Requested size: 98.401pt x 73.8007pt.
-<./imgs_themed/C3/3-4/lap_phuong.pdf, id=794, 310.15875pt x 309.155pt>
-File: ./imgs_themed/C3/3-4/lap_phuong.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-4/lap_phuong.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-4/lap_phuong.pdf  used on input line 76.
+<./imgs/C3/3-4/lap_phuong.pdf, id=799, 310.15875pt x 309.155pt>
+File: ./imgs/C3/3-4/lap_phuong.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-4/lap_phuong.pdf>
+Package pdftex.def Info: ./imgs/C3/3-4/lap_phuong.pdf  used on input line 76.
 (pdftex.def)             Requested size: 98.401pt x 98.08249pt.
- [31 <./imgs_themed/C3/3-4/hinh_tru.pdf> <./imgs_themed/C3/3-4/hinh_non.pdf> <./imgs_themed/C3/3-4/hinh_cau.pdf> <./imgs_themed/C3/3-4/hop_cn.pdf> <./imgs_themed/C3/3-4/lap_phuong.pdf>]
-<./imgs_themed/C3/3-4/HCM2526.pdf, id=819, 833.1125pt x 469.755pt>
-File: ./imgs_themed/C3/3-4/HCM2526.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-4/HCM2526.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-4/HCM2526.pdf  used on input line 93.
+ [31 <./imgs/C3/3-4/hinh_tru.pdf> <./imgs/C3/3-4/hinh_non.pdf> <./imgs/C3/3-4/hinh_cau.pdf> <./imgs/C3/3-4/hop_cn.pdf> <./imgs/C3/3-4/lap_phuong.pdf>]
+<./imgs/C3/3-4/HCM2526.pdf, id=824, 833.1125pt x 469.755pt>
+File: ./imgs/C3/3-4/HCM2526.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-4/HCM2526.pdf>
+Package pdftex.def Info: ./imgs/C3/3-4/HCM2526.pdf  used on input line 93.
 (pdftex.def)             Requested size: 164.0pt x 92.46558pt.
-<./imgs_themed/C3/3-4/HCM2425.pdf, id=820, 570.13pt x 312.16624pt>
-File: ./imgs_themed/C3/3-4/HCM2425.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-4/HCM2425.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-4/HCM2425.pdf  used on input line 109.
+<./imgs/C3/3-4/HCM2425.pdf, id=825, 570.13pt x 312.16624pt>
+File: ./imgs/C3/3-4/HCM2425.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-4/HCM2425.pdf>
+Package pdftex.def Info: ./imgs/C3/3-4/HCM2425.pdf  used on input line 109.
 (pdftex.def)             Requested size: 164.0pt x 89.79234pt.
-<./imgs_themed/C3/3-4/HCM2324.pdf, id=821, 197.73875pt x 402.50375pt>
-File: ./imgs_themed/C3/3-4/HCM2324.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-4/HCM2324.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-4/HCM2324.pdf  used on input line 124.
+<./imgs/C3/3-4/HCM2324.pdf, id=826, 197.73875pt x 402.50375pt>
+File: ./imgs/C3/3-4/HCM2324.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-4/HCM2324.pdf>
+Package pdftex.def Info: ./imgs/C3/3-4/HCM2324.pdf  used on input line 124.
 (pdftex.def)             Requested size: 65.599pt x 133.5268pt.
-<./imgs_themed/C3/3-4/HCM2223.pdf, id=822, 729.72626pt x 314.17375pt>
-File: ./imgs_themed/C3/3-4/HCM2223.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-4/HCM2223.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-4/HCM2223.pdf  used on input line 140.
+<./imgs/C3/3-4/HCM2223.pdf, id=827, 729.72626pt x 314.17375pt>
+File: ./imgs/C3/3-4/HCM2223.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-4/HCM2223.pdf>
+Package pdftex.def Info: ./imgs/C3/3-4/HCM2223.pdf  used on input line 140.
 (pdftex.def)             Requested size: 164.0pt x 70.60454pt.
-<./imgs_themed/C3/3-4/HCM2021.pdf, id=823, 315.1775pt x 413.545pt>
-File: ./imgs_themed/C3/3-4/HCM2021.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-4/HCM2021.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-4/HCM2021.pdf  used on input line 156.
+<./imgs/C3/3-4/HCM2021.pdf, id=828, 315.1775pt x 413.545pt>
+File: ./imgs/C3/3-4/HCM2021.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-4/HCM2021.pdf>
+Package pdftex.def Info: ./imgs/C3/3-4/HCM2021.pdf  used on input line 156.
 (pdftex.def)             Requested size: 82.0pt x 107.58856pt.
- [32 <./imgs_themed/C3/3-4/HCM2526.pdf> <./imgs_themed/C3/3-4/HCM2425.pdf> <./imgs_themed/C3/3-4/HCM2324.pdf> <./imgs_themed/C3/3-4/HCM2223.pdf> <./imgs_themed/C3/3-4/HCM2021.pdf>]
-<./imgs_themed/C3/3-4/TV2526.pdf, id=864, 809.0225pt x 662.475pt>
-File: ./imgs_themed/C3/3-4/TV2526.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-4/TV2526.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-4/TV2526.pdf  used on input line 172.
+ [32 <./imgs/C3/3-4/HCM2526.pdf> <./imgs/C3/3-4/HCM2425.pdf> <./imgs/C3/3-4/HCM2324.pdf> <./imgs/C3/3-4/HCM2223.pdf> <./imgs/C3/3-4/HCM2021.pdf>]
+<./imgs/C3/3-4/TV2526.pdf, id=869, 809.0225pt x 662.475pt>
+File: ./imgs/C3/3-4/TV2526.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-4/TV2526.pdf>
+Package pdftex.def Info: ./imgs/C3/3-4/TV2526.pdf  used on input line 172.
 (pdftex.def)             Requested size: 164.0pt x 134.29196pt.
-<./imgs_themed/C3/3-4/DN2526.pdf, id=865, 416.55624pt x 364.36125pt>
-File: ./imgs_themed/C3/3-4/DN2526.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-4/DN2526.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-4/DN2526.pdf  used on input line 184.
+<./imgs/C3/3-4/DN2526.pdf, id=870, 416.55624pt x 364.36125pt>
+File: ./imgs/C3/3-4/DN2526.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-4/DN2526.pdf>
+Package pdftex.def Info: ./imgs/C3/3-4/DN2526.pdf  used on input line 184.
 (pdftex.def)             Requested size: 123.0pt x 107.58571pt.
-<./imgs_themed/C3/3-4/SL2526.pdf, id=866, 82.3075pt x 415.5525pt>
-File: ./imgs_themed/C3/3-4/SL2526.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-4/SL2526.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-4/SL2526.pdf  used on input line 200.
+<./imgs/C3/3-4/SL2526.pdf, id=871, 82.3075pt x 415.5525pt>
+File: ./imgs/C3/3-4/SL2526.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-4/SL2526.pdf>
+Package pdftex.def Info: ./imgs/C3/3-4/SL2526.pdf  used on input line 200.
 (pdftex.def)             Requested size: 29.5188pt x 149.03445pt.
-<./imgs_themed/C3/3-4/NA2526a.pdf, id=867, 543.02875pt x 369.38pt>
-File: ./imgs_themed/C3/3-4/NA2526a.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-4/NA2526a.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-4/NA2526a.pdf  used on input line 212.
+<./imgs/C3/3-4/NA2526a.pdf, id=872, 543.02875pt x 369.38pt>
+File: ./imgs/C3/3-4/NA2526a.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-4/NA2526a.pdf>
+Package pdftex.def Info: ./imgs/C3/3-4/NA2526a.pdf  used on input line 212.
 (pdftex.def)             Requested size: 147.599pt x 100.399pt.
-<./imgs_themed/C3/3-4/LS2526.pdf, id=868, 356.33125pt x 306.14375pt>
-File: ./imgs_themed/C3/3-4/LS2526.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-4/LS2526.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-4/LS2526.pdf  used on input line 224.
+<./imgs/C3/3-4/LS2526.pdf, id=873, 356.33125pt x 306.14375pt>
+File: ./imgs/C3/3-4/LS2526.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-4/LS2526.pdf>
+Package pdftex.def Info: ./imgs/C3/3-4/LS2526.pdf  used on input line 224.
 (pdftex.def)             Requested size: 98.401pt x 84.5378pt.
- [33 <./imgs_themed/C3/3-4/TV2526.pdf> <./imgs_themed/C3/3-4/DN2526.pdf> <./imgs_themed/C3/3-4/SL2526.pdf> <./imgs_themed/C3/3-4/NA2526a.pdf> <./imgs_themed/C3/3-4/LS2526.pdf>]
-<./imgs_themed/C3/3-4/TK1.pdf, id=905, 416.55624pt x 242.9075pt>
-File: ./imgs_themed/C3/3-4/TK1.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-4/TK1.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-4/TK1.pdf  used on input line 240.
+ [33 <./imgs/C3/3-4/TV2526.pdf> <./imgs/C3/3-4/DN2526.pdf> <./imgs/C3/3-4/SL2526.pdf> <./imgs/C3/3-4/NA2526a.pdf> <./imgs/C3/3-4/LS2526.pdf>]
+<./imgs/C3/3-4/TK1.pdf, id=910, 416.55624pt x 242.9075pt>
+File: ./imgs/C3/3-4/TK1.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-4/TK1.pdf>
+Package pdftex.def Info: ./imgs/C3/3-4/TK1.pdf  used on input line 240.
 (pdftex.def)             Requested size: 131.2005pt x 76.50514pt.
-<./imgs_themed/C3/3-4/KG2526.pdf, id=906, 496.85625pt x 504.88625pt>
-File: ./imgs_themed/C3/3-4/KG2526.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-4/KG2526.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-4/KG2526.pdf  used on input line 252.
+<./imgs/C3/3-4/KG2526.pdf, id=911, 496.85625pt x 504.88625pt>
+File: ./imgs/C3/3-4/KG2526.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-4/KG2526.pdf>
+Package pdftex.def Info: ./imgs/C3/3-4/KG2526.pdf  used on input line 252.
 (pdftex.def)             Requested size: 114.7995pt x 116.65295pt.
-<./imgs_themed/C3/3-4/TK3.pdf, id=907, 467.7475pt x 289.08pt>
-File: ./imgs_themed/C3/3-4/TK3.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-4/TK3.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-4/TK3.pdf  used on input line 269.
+<./imgs/C3/3-4/TK3.pdf, id=912, 467.7475pt x 289.08pt>
+File: ./imgs/C3/3-4/TK3.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-4/TK3.pdf>
+Package pdftex.def Info: ./imgs/C3/3-4/TK3.pdf  used on input line 269.
 (pdftex.def)             Requested size: 164.0pt x 101.35594pt.
-<./imgs_themed/C3/3-4/TK2.pdf, id=908, 244.915pt x 217.81375pt>
-File: ./imgs_themed/C3/3-4/TK2.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-4/TK2.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-4/TK2.pdf  used on input line 285.
+<./imgs/C3/3-4/TK2.pdf, id=913, 244.915pt x 217.81375pt>
+File: ./imgs/C3/3-4/TK2.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-4/TK2.pdf>
+Package pdftex.def Info: ./imgs/C3/3-4/TK2.pdf  used on input line 285.
 (pdftex.def)             Requested size: 114.7995pt x 102.09328pt.
-<./imgs_themed/C3/3-4/QN2526.pdf, id=909, 418.56375pt x 366.36874pt>
-File: ./imgs_themed/C3/3-4/QN2526.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-4/QN2526.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-4/QN2526.pdf  used on input line 297.
+<./imgs/C3/3-4/QN2526.pdf, id=914, 418.56375pt x 366.36874pt>
+File: ./imgs/C3/3-4/QN2526.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-4/QN2526.pdf>
+Package pdftex.def Info: ./imgs/C3/3-4/QN2526.pdf  used on input line 297.
 (pdftex.def)             Requested size: 114.7995pt x 100.48058pt.
- [34 <./imgs_themed/C3/3-4/TK1.pdf> <./imgs_themed/C3/3-4/KG2526.pdf> <./imgs_themed/C3/3-4/TK3.pdf> <./imgs_themed/C3/3-4/TK2.pdf> <./imgs_themed/C3/3-4/QN2526.pdf>]
-<./imgs_themed/C3/3-4/TK5.pdf, id=943, 485.815pt x 291.0875pt>
-File: ./imgs_themed/C3/3-4/TK5.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-4/TK5.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-4/TK5.pdf  used on input line 310.
+ [34 <./imgs/C3/3-4/TK1.pdf> <./imgs/C3/3-4/KG2526.pdf> <./imgs/C3/3-4/TK3.pdf> <./imgs/C3/3-4/TK2.pdf> <./imgs/C3/3-4/QN2526.pdf>]
+<./imgs/C3/3-4/TK5.pdf, id=948, 485.815pt x 291.0875pt>
+File: ./imgs/C3/3-4/TK5.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-4/TK5.pdf>
+Package pdftex.def Info: ./imgs/C3/3-4/TK5.pdf  used on input line 310.
 (pdftex.def)             Requested size: 164.0pt x 98.2622pt.
-<./imgs_themed/C3/3-4/ND2526.pdf, id=944, 308.15125pt x 729.72626pt>
-File: ./imgs_themed/C3/3-4/ND2526.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-4/ND2526.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-4/ND2526.pdf  used on input line 330.
+<./imgs/C3/3-4/ND2526.pdf, id=949, 308.15125pt x 729.72626pt>
+File: ./imgs/C3/3-4/ND2526.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-4/ND2526.pdf>
+Package pdftex.def Info: ./imgs/C3/3-4/ND2526.pdf  used on input line 330.
 (pdftex.def)             Requested size: 49.2005pt x 116.50249pt.
-<./imgs_themed/C3/3-4/TK4.pdf, id=945, 436.63126pt x 420.57124pt>
-File: ./imgs_themed/C3/3-4/TK4.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-4/TK4.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-4/TK4.pdf  used on input line 342.
+<./imgs/C3/3-4/TK4.pdf, id=950, 436.63126pt x 420.57124pt>
+File: ./imgs/C3/3-4/TK4.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-4/TK4.pdf>
+Package pdftex.def Info: ./imgs/C3/3-4/TK4.pdf  used on input line 342.
 (pdftex.def)             Requested size: 147.599pt x 142.1709pt.
-<./imgs_themed/C3/3-4/TK6.pdf, id=946, 318.18875pt x 447.6725pt>
-File: ./imgs_themed/C3/3-4/TK6.pdf Graphic file (type pdf)
-<use ./imgs_themed/C3/3-4/TK6.pdf>
-Package pdftex.def Info: ./imgs_themed/C3/3-4/TK6.pdf  used on input line 358.
+<./imgs/C3/3-4/TK6.pdf, id=951, 318.18875pt x 447.6725pt>
+File: ./imgs/C3/3-4/TK6.pdf Graphic file (type pdf)
+<use ./imgs/C3/3-4/TK6.pdf>
+Package pdftex.def Info: ./imgs/C3/3-4/TK6.pdf  used on input line 358.
 (pdftex.def)             Requested size: 98.401pt x 138.44232pt.
-) [35 <./imgs_themed/C3/3-4/TK5.pdf> <./imgs_themed/C3/3-4/ND2526.pdf> <./imgs_themed/C3/3-4/TK4.pdf> <./imgs_themed/C3/3-4/TK6.pdf>] [36
+) [35 <./imgs/C3/3-4/TK5.pdf> <./imgs/C3/3-4/ND2526.pdf> <./imgs/C3/3-4/TK4.pdf> <./imgs/C3/3-4/TK6.pdf>] [36
 
 ]
 Ch\uhorn \ohorn ng 4.
@@ -2301,171 +2301,188 @@ Overfull \hbox (5.20166pt too wide) in paragraph at lines 51--51
  []
 
 (./section/DE_THAM_KHAO/DE1/DE1.tex
-<./imgs_themed/C4/DE1/Bieu_do.pdf, id=978, 546.04pt x 314.17375pt>
-File: ./imgs_themed/C4/DE1/Bieu_do.pdf Graphic file (type pdf)
-<use ./imgs_themed/C4/DE1/Bieu_do.pdf>
-Package pdftex.def Info: ./imgs_themed/C4/DE1/Bieu_do.pdf  used on input line 38.
-(pdftex.def)             Requested size: 245.36258pt x 141.17552pt.
- [37 <./imgs_themed/C4/DE1/Bieu_do.pdf>]
-<./imgs_themed/C4/DE1/Bai4.pdf, id=1000, 499.8675pt x 251.94125pt>
-File: ./imgs_themed/C4/DE1/Bai4.pdf Graphic file (type pdf)
-<use ./imgs_themed/C4/DE1/Bai4.pdf>
-Package pdftex.def Info: ./imgs_themed/C4/DE1/Bai4.pdf  used on input line 51.
+<./imgs/C4/DE1/Bieu_do.pdf, id=983, 566.115pt x 333.245pt>
+File: ./imgs/C4/DE1/Bieu_do.pdf Graphic file (type pdf)
+<use ./imgs/C4/DE1/Bieu_do.pdf>
+Package pdftex.def Info: ./imgs/C4/DE1/Bieu_do.pdf  used on input line 38.
+(pdftex.def)             Requested size: 245.36258pt x 144.43156pt.
+ [37 <./imgs/C4/DE1/Bieu_do.pdf>]
+<./imgs/C4/DE1/Bai4.pdf, id=1012, 499.8675pt x 251.94125pt>
+File: ./imgs/C4/DE1/Bai4.pdf Graphic file (type pdf)
+<use ./imgs/C4/DE1/Bai4.pdf>
+Package pdftex.def Info: ./imgs/C4/DE1/Bai4.pdf  used on input line 51.
 (pdftex.def)             Requested size: 164.0pt x 82.65648pt.
-<./imgs_themed/C4/DE1/Bai5.pdf, id=1001, 347.2975pt x 219.82124pt>
-File: ./imgs_themed/C4/DE1/Bai5.pdf Graphic file (type pdf)
-<use ./imgs_themed/C4/DE1/Bai5.pdf>
-Package pdftex.def Info: ./imgs_themed/C4/DE1/Bai5.pdf  used on input line 68.
+<./imgs/C4/DE1/Bai5.pdf, id=1013, 347.2975pt x 219.82124pt>
+File: ./imgs/C4/DE1/Bai5.pdf Graphic file (type pdf)
+<use ./imgs/C4/DE1/Bai5.pdf>
+Package pdftex.def Info: ./imgs/C4/DE1/Bai5.pdf  used on input line 68.
 (pdftex.def)             Requested size: 164.0pt x 103.8057pt.
-) (./section/DE_THAM_KHAO/DE2/DE2.tex [38 <./imgs_themed/C4/DE1/Bai4.pdf> <./imgs_themed/C4/DE1/Bai5.pdf>]
-<./imgs_themed/C4/DE2/Bai4.pdf, id=1030, 357.335pt x 306.14375pt>
-File: ./imgs_themed/C4/DE2/Bai4.pdf Graphic file (type pdf)
-<use ./imgs_themed/C4/DE2/Bai4.pdf>
-Package pdftex.def Info: ./imgs_themed/C4/DE2/Bai4.pdf  used on input line 58.
+) (./section/DE_THAM_KHAO/DE2/DE2.tex [38 <./imgs/C4/DE1/Bai4.pdf> <./imgs/C4/DE1/Bai5.pdf>]
+<./imgs/C4/DE2/Bai4.pdf, id=1042, 357.335pt x 306.14375pt>
+File: ./imgs/C4/DE2/Bai4.pdf Graphic file (type pdf)
+<use ./imgs/C4/DE2/Bai4.pdf>
+Package pdftex.def Info: ./imgs/C4/DE2/Bai4.pdf  used on input line 58.
 (pdftex.def)             Requested size: 114.7995pt x 98.35104pt.
-<./imgs_themed/C4/DE2/Bai5.pdf, id=1031, 933.4875pt x 659.46375pt>
-File: ./imgs_themed/C4/DE2/Bai5.pdf Graphic file (type pdf)
-<use ./imgs_themed/C4/DE2/Bai5.pdf>
-Package pdftex.def Info: ./imgs_themed/C4/DE2/Bai5.pdf  used on input line 74.
+<./imgs/C4/DE2/Bai5.pdf, id=1043, 933.4875pt x 659.46375pt>
+File: ./imgs/C4/DE2/Bai5.pdf Graphic file (type pdf)
+<use ./imgs/C4/DE2/Bai5.pdf>
+Package pdftex.def Info: ./imgs/C4/DE2/Bai5.pdf  used on input line 74.
 (pdftex.def)             Requested size: 164.0pt x 115.85063pt.
- [39 <./imgs_themed/C4/DE2/Bai4.pdf> <./imgs_themed/C4/DE2/Bai5.pdf>]) (./section/DE_THAM_KHAO/DE3/DE3.tex
-<./imgs_themed/C4/DE3/Bieu_do.pdf, id=1056, 553.06625pt x 334.24875pt>
-File: ./imgs_themed/C4/DE3/Bieu_do.pdf Graphic file (type pdf)
-<use ./imgs_themed/C4/DE3/Bieu_do.pdf>
-Package pdftex.def Info: ./imgs_themed/C4/DE3/Bieu_do.pdf  used on input line 36.
+ [39 <./imgs/C4/DE2/Bai4.pdf> <./imgs/C4/DE2/Bai5.pdf>]) (./section/DE_THAM_KHAO/DE3/DE3.tex
+<./imgs/C4/DE3/Bieu_do.pdf, id=1068, 553.06625pt x 334.24875pt>
+File: ./imgs/C4/DE3/Bieu_do.pdf Graphic file (type pdf)
+<use ./imgs/C4/DE3/Bieu_do.pdf>
+Package pdftex.def Info: ./imgs/C4/DE3/Bieu_do.pdf  used on input line 36.
 (pdftex.def)             Requested size: 245.36258pt x 148.28375pt.
-<./imgs_themed/C4/DE3/Bai4.pdf, id=1057, 852.18375pt x 257.96375pt>
-File: ./imgs_themed/C4/DE3/Bai4.pdf Graphic file (type pdf)
-<use ./imgs_themed/C4/DE3/Bai4.pdf>
-Package pdftex.def Info: ./imgs_themed/C4/DE3/Bai4.pdf  used on input line 52.
+<./imgs/C4/DE3/Bai4.pdf, id=1069, 852.18375pt x 257.96375pt>
+File: ./imgs/C4/DE3/Bai4.pdf Graphic file (type pdf)
+<use ./imgs/C4/DE3/Bai4.pdf>
+Package pdftex.def Info: ./imgs/C4/DE3/Bai4.pdf  used on input line 52.
 (pdftex.def)             Requested size: 214.69049pt x 64.98672pt.
- [40 <./imgs_themed/C4/DE3/Bieu_do.pdf>]
-<./imgs_themed/C4/DE3/Bai5.pdf, id=1083, 323.2075pt x 264.99pt>
-File: ./imgs_themed/C4/DE3/Bai5.pdf Graphic file (type pdf)
-<use ./imgs_themed/C4/DE3/Bai5.pdf>
-Package pdftex.def Info: ./imgs_themed/C4/DE3/Bai5.pdf  used on input line 65.
+ [40 <./imgs/C4/DE3/Bieu_do.pdf>]
+<./imgs/C4/DE3/Bai5.pdf, id=1097, 323.2075pt x 264.99pt>
+File: ./imgs/C4/DE3/Bai5.pdf Graphic file (type pdf)
+<use ./imgs/C4/DE3/Bai5.pdf>
+Package pdftex.def Info: ./imgs/C4/DE3/Bai5.pdf  used on input line 65.
 (pdftex.def)             Requested size: 164.0pt x 134.45976pt.
-) (./section/DE_THAM_KHAO/DE4/DE4.tex [41 <./imgs_themed/C4/DE3/Bai5.pdf> <./imgs_themed/C4/DE3/Bai4.pdf>]
-<./imgs_themed/C4/DE4/Bieu_do.pdf, id=1111, 476.78125pt x 305.14pt>
-File: ./imgs_themed/C4/DE4/Bieu_do.pdf Graphic file (type pdf)
-<use ./imgs_themed/C4/DE4/Bieu_do.pdf>
-Package pdftex.def Info: ./imgs_themed/C4/DE4/Bieu_do.pdf  used on input line 35.
+) (./section/DE_THAM_KHAO/DE4/DE4.tex [41 <./imgs/C4/DE3/Bai5.pdf> <./imgs/C4/DE3/Bai4.pdf>]
+<./imgs/C4/DE4/Bieu_do.pdf, id=1125, 476.78125pt x 305.14pt>
+File: ./imgs/C4/DE4/Bieu_do.pdf Graphic file (type pdf)
+<use ./imgs/C4/DE4/Bieu_do.pdf>
+Package pdftex.def Info: ./imgs/C4/DE4/Bieu_do.pdf  used on input line 35.
 (pdftex.def)             Requested size: 164.0pt x 104.96144pt.
-<./imgs_themed/C4/DE4/Bai4.pdf, id=1112, 277.035pt x 120.45pt>
-File: ./imgs_themed/C4/DE4/Bai4.pdf Graphic file (type pdf)
-<use ./imgs_themed/C4/DE4/Bai4.pdf>
-Package pdftex.def Info: ./imgs_themed/C4/DE4/Bai4.pdf  used on input line 52.
+<./imgs/C4/DE4/Bai4.pdf, id=1126, 277.035pt x 120.45pt>
+File: ./imgs/C4/DE4/Bai4.pdf Graphic file (type pdf)
+<use ./imgs/C4/DE4/Bai4.pdf>
+Package pdftex.def Info: ./imgs/C4/DE4/Bai4.pdf  used on input line 52.
 (pdftex.def)             Requested size: 164.0pt x 71.3038pt.
-<./imgs_themed/C4/DE4/Bai5.pdf, id=1113, 2121.9275pt x 1727.45375pt>
-File: ./imgs_themed/C4/DE4/Bai5.pdf Graphic file (type pdf)
-<use ./imgs_themed/C4/DE4/Bai5.pdf>
-Package pdftex.def Info: ./imgs_themed/C4/DE4/Bai5.pdf  used on input line 68.
+<./imgs/C4/DE4/Bai5.pdf, id=1127, 2121.9275pt x 1727.45375pt>
+File: ./imgs/C4/DE4/Bai5.pdf Graphic file (type pdf)
+<use ./imgs/C4/DE4/Bai5.pdf>
+Package pdftex.def Info: ./imgs/C4/DE4/Bai5.pdf  used on input line 68.
 (pdftex.def)             Requested size: 114.7995pt x 93.4419pt.
-<./imgs_themed/C4/DE4/Bai6.pdf, id=1114, 1007.765pt x 382.42876pt>
-File: ./imgs_themed/C4/DE4/Bai6.pdf Graphic file (type pdf)
-<use ./imgs_themed/C4/DE4/Bai6.pdf>
-Package pdftex.def Info: ./imgs_themed/C4/DE4/Bai6.pdf  used on input line 80.
+<./imgs/C4/DE4/Bai6.pdf, id=1128, 1007.765pt x 382.42876pt>
+File: ./imgs/C4/DE4/Bai6.pdf Graphic file (type pdf)
+<use ./imgs/C4/DE4/Bai6.pdf>
+Package pdftex.def Info: ./imgs/C4/DE4/Bai6.pdf  used on input line 80.
 (pdftex.def)             Requested size: 164.0pt x 62.23438pt.
-) (./section/DE_THAM_KHAO/DE5/DE5.tex [42 <./imgs_themed/C4/DE4/Bieu_do.pdf> <./imgs_themed/C4/DE4/Bai4.pdf> <./imgs_themed/C4/DE4/Bai5.pdf> <./imgs_themed/C4/DE4/Bai6.pdf>]
-<./imgs_themed/C4/DE5/Bai4.pdf, id=1177, 1137.24875pt x 834.11626pt>
-File: ./imgs_themed/C4/DE5/Bai4.pdf Graphic file (type pdf)
-<use ./imgs_themed/C4/DE5/Bai4.pdf>
-Package pdftex.def Info: ./imgs_themed/C4/DE5/Bai4.pdf  used on input line 49.
+) (./section/DE_THAM_KHAO/DE5/DE5.tex [42 <./imgs/C4/DE4/Bieu_do.pdf> <./imgs/C4/DE4/Bai4.pdf> <./imgs/C4/DE4/Bai5.pdf> <./imgs/C4/DE4/Bai6.pdf>]
+<./imgs/C4/DE5/Bai4.pdf, id=1191, 1137.24875pt x 834.11626pt>
+File: ./imgs/C4/DE5/Bai4.pdf Graphic file (type pdf)
+<use ./imgs/C4/DE5/Bai4.pdf>
+Package pdftex.def Info: ./imgs/C4/DE5/Bai4.pdf  used on input line 49.
 (pdftex.def)             Requested size: 131.2005pt x 96.22044pt.
-<./imgs_themed/C4/DE5/Bai5.pdf, id=1178, 532.99126pt x 598.235pt>
-File: ./imgs_themed/C4/DE5/Bai5.pdf Graphic file (type pdf)
-<use ./imgs_themed/C4/DE5/Bai5.pdf>
-Package pdftex.def Info: ./imgs_themed/C4/DE5/Bai5.pdf  used on input line 65.
+<./imgs/C4/DE5/Bai5.pdf, id=1192, 532.99126pt x 598.235pt>
+File: ./imgs/C4/DE5/Bai5.pdf Graphic file (type pdf)
+<use ./imgs/C4/DE5/Bai5.pdf>
+Package pdftex.def Info: ./imgs/C4/DE5/Bai5.pdf  used on input line 65.
 (pdftex.def)             Requested size: 164.0pt x 184.07256pt.
- [43 <./imgs_themed/C4/DE5/Bai4.pdf> <./imgs_themed/C4/DE5/Bai5.pdf>]) (./section/DE_THAM_KHAO/DE6/DE6.tex
-<./imgs_themed/C4/DE6/Bieu_do.pdf, id=1207, 476.78125pt x 305.14pt>
-File: ./imgs_themed/C4/DE6/Bieu_do.pdf Graphic file (type pdf)
-<use ./imgs_themed/C4/DE6/Bieu_do.pdf>
-Package pdftex.def Info: ./imgs_themed/C4/DE6/Bieu_do.pdf  used on input line 35.
+ [43 <./imgs/C4/DE5/Bai4.pdf> <./imgs/C4/DE5/Bai5.pdf>]) (./section/DE_THAM_KHAO/DE6/DE6.tex
+<./imgs/C4/DE6/Bieu_do.pdf, id=1221, 476.78125pt x 305.14pt>
+File: ./imgs/C4/DE6/Bieu_do.pdf Graphic file (type pdf)
+<use ./imgs/C4/DE6/Bieu_do.pdf>
+Package pdftex.def Info: ./imgs/C4/DE6/Bieu_do.pdf  used on input line 35.
 (pdftex.def)             Requested size: 164.0pt x 104.96144pt.
- [44 <./imgs_themed/C4/DE6/Bieu_do.pdf>]
-<./imgs_themed/C4/DE6/Bai4.pdf, id=1253, 551.05875pt x 236.885pt>
-File: ./imgs_themed/C4/DE6/Bai4.pdf Graphic file (type pdf)
-<use ./imgs_themed/C4/DE6/Bai4.pdf>
-Package pdftex.def Info: ./imgs_themed/C4/DE6/Bai4.pdf  used on input line 51.
+ [44 <./imgs/C4/DE6/Bieu_do.pdf>]
+<./imgs/C4/DE6/Bai4.pdf, id=1268, 551.05875pt x 236.885pt>
+File: ./imgs/C4/DE6/Bai4.pdf Graphic file (type pdf)
+<use ./imgs/C4/DE6/Bai4.pdf>
+Package pdftex.def Info: ./imgs/C4/DE6/Bai4.pdf  used on input line 51.
 (pdftex.def)             Requested size: 164.0pt x 70.49855pt.
-<./imgs_themed/C4/DE6/Bai5.pdf, id=1254, 197.73875pt x 415.5525pt>
-File: ./imgs_themed/C4/DE6/Bai5.pdf Graphic file (type pdf)
-<use ./imgs_themed/C4/DE6/Bai5.pdf>
-Package pdftex.def Info: ./imgs_themed/C4/DE6/Bai5.pdf  used on input line 67.
+<./imgs/C4/DE6/Bai5.pdf, id=1269, 197.73875pt x 415.5525pt>
+File: ./imgs/C4/DE6/Bai5.pdf Graphic file (type pdf)
+<use ./imgs/C4/DE6/Bai5.pdf>
+Package pdftex.def Info: ./imgs/C4/DE6/Bai5.pdf  used on input line 67.
 (pdftex.def)             Requested size: 65.599pt x 137.85559pt.
-) (./section/DE_THAM_KHAO/DE7/DE7.tex [45 <./imgs_themed/C4/DE6/Bai4.pdf> <./imgs_themed/C4/DE6/Bai5.pdf>]
-<./imgs_themed/C4/DE7/Bai4.pdf, id=1280, 532.99126pt x 335.2525pt>
-File: ./imgs_themed/C4/DE7/Bai4.pdf Graphic file (type pdf)
-<use ./imgs_themed/C4/DE7/Bai4.pdf>
-Package pdftex.def Info: ./imgs_themed/C4/DE7/Bai4.pdf  used on input line 60.
+) (./section/DE_THAM_KHAO/DE7/DE7.tex [45 <./imgs/C4/DE6/Bai4.pdf> <./imgs/C4/DE6/Bai5.pdf>]
+<./imgs/C4/DE7/Bai4.pdf, id=1294, 532.99126pt x 335.2525pt>
+File: ./imgs/C4/DE7/Bai4.pdf Graphic file (type pdf)
+<use ./imgs/C4/DE7/Bai4.pdf>
+Package pdftex.def Info: ./imgs/C4/DE7/Bai4.pdf  used on input line 60.
 (pdftex.def)             Requested size: 164.0pt x 103.15475pt.
- [46 <./imgs_themed/C4/DE7/Bai4.pdf>]
-<./imgs_themed/C4/DE7/Bai5.pdf, id=1301, 531.9875pt x 480.79625pt>
-File: ./imgs_themed/C4/DE7/Bai5.pdf Graphic file (type pdf)
-<use ./imgs_themed/C4/DE7/Bai5.pdf>
-Package pdftex.def Info: ./imgs_themed/C4/DE7/Bai5.pdf  used on input line 76.
+ [46 <./imgs/C4/DE7/Bai4.pdf>]
+<./imgs/C4/DE7/Bai5.pdf, id=1315, 531.9875pt x 480.79625pt>
+File: ./imgs/C4/DE7/Bai5.pdf Graphic file (type pdf)
+<use ./imgs/C4/DE7/Bai5.pdf>
+Package pdftex.def Info: ./imgs/C4/DE7/Bai5.pdf  used on input line 76.
 (pdftex.def)             Requested size: 131.2005pt x 118.57008pt.
-) (./section/DE_THAM_KHAO/DE8/DE8.tex [47 <./imgs_themed/C4/DE7/Bai5.pdf>]
-<./imgs_themed/C4/DE8/Bieu_do.pdf, id=1325, 476.78125pt x 305.14pt>
-File: ./imgs_themed/C4/DE8/Bieu_do.pdf Graphic file (type pdf)
-<use ./imgs_themed/C4/DE8/Bieu_do.pdf>
-Package pdftex.def Info: ./imgs_themed/C4/DE8/Bieu_do.pdf  used on input line 35.
+) (./section/DE_THAM_KHAO/DE8/DE8.tex [47 <./imgs/C4/DE7/Bai5.pdf>]
+<./imgs/C4/DE8/Bieu_do.pdf, id=1339, 476.78125pt x 305.14pt>
+File: ./imgs/C4/DE8/Bieu_do.pdf Graphic file (type pdf)
+<use ./imgs/C4/DE8/Bieu_do.pdf>
+Package pdftex.def Info: ./imgs/C4/DE8/Bieu_do.pdf  used on input line 35.
 (pdftex.def)             Requested size: 164.0pt x 104.96144pt.
-<./imgs_themed/C4/DE8/Bai4.pdf, id=1326, 470.75874pt x 301.125pt>
-File: ./imgs_themed/C4/DE8/Bai4.pdf Graphic file (type pdf)
-<use ./imgs_themed/C4/DE8/Bai4.pdf>
-Package pdftex.def Info: ./imgs_themed/C4/DE8/Bai4.pdf  used on input line 51.
+<./imgs/C4/DE8/Bai4.pdf, id=1340, 470.75874pt x 301.125pt>
+File: ./imgs/C4/DE8/Bai4.pdf Graphic file (type pdf)
+<use ./imgs/C4/DE8/Bai4.pdf>
+Package pdftex.def Info: ./imgs/C4/DE8/Bai4.pdf  used on input line 51.
 (pdftex.def)             Requested size: 164.0pt x 104.90367pt.
-<./imgs_themed/C4/DE8/Bai5.pdf, id=1327, 192.72pt x 276.03125pt>
-File: ./imgs_themed/C4/DE8/Bai5.pdf Graphic file (type pdf)
-<use ./imgs_themed/C4/DE8/Bai5.pdf>
-Package pdftex.def Info: ./imgs_themed/C4/DE8/Bai5.pdf  used on input line 72.
+<./imgs/C4/DE8/Bai5.pdf, id=1341, 192.72pt x 276.03125pt>
+File: ./imgs/C4/DE8/Bai5.pdf Graphic file (type pdf)
+<use ./imgs/C4/DE8/Bai5.pdf>
+Package pdftex.def Info: ./imgs/C4/DE8/Bai5.pdf  used on input line 72.
 (pdftex.def)             Requested size: 114.7995pt x 164.42384pt.
-<./imgs_themed/C4/DE8/Bai6.pdf, id=1328, 132.495pt x 21.07875pt>
-File: ./imgs_themed/C4/DE8/Bai6.pdf Graphic file (type pdf)
-<use ./imgs_themed/C4/DE8/Bai6.pdf>
-Package pdftex.def Info: ./imgs_themed/C4/DE8/Bai6.pdf  used on input line 90.
+<./imgs/C4/DE8/Bai6.pdf, id=1342, 132.495pt x 21.07875pt>
+File: ./imgs/C4/DE8/Bai6.pdf Graphic file (type pdf)
+<use ./imgs/C4/DE8/Bai6.pdf>
+Package pdftex.def Info: ./imgs/C4/DE8/Bai6.pdf  used on input line 90.
 (pdftex.def)             Requested size: 164.0pt x 26.09264pt.
- [48 <./imgs_themed/C4/DE8/Bieu_do.pdf> <./imgs_themed/C4/DE8/Bai4.pdf> <./imgs_themed/C4/DE8/Bai5.pdf> <./imgs_themed/C4/DE8/Bai6.pdf>]) (./section/DE_THAM_KHAO/DE9/DE9.tex
-<./imgs_themed/C4/DE9/Bieu_do.pdf, id=1385, 558.085pt x 333.245pt>
-File: ./imgs_themed/C4/DE9/Bieu_do.pdf Graphic file (type pdf)
-<use ./imgs_themed/C4/DE9/Bieu_do.pdf>
-Package pdftex.def Info: ./imgs_themed/C4/DE9/Bieu_do.pdf  used on input line 37.
+ [48 <./imgs/C4/DE8/Bieu_do.pdf> <./imgs/C4/DE8/Bai4.pdf> <./imgs/C4/DE8/Bai5.pdf> <./imgs/C4/DE8/Bai6.pdf>]) (./section/DE_THAM_KHAO/DE9/DE9.tex
+<./imgs/C4/DE9/Bieu_do.pdf, id=1399, 558.085pt x 333.245pt>
+File: ./imgs/C4/DE9/Bieu_do.pdf Graphic file (type pdf)
+<use ./imgs/C4/DE9/Bieu_do.pdf>
+Package pdftex.def Info: ./imgs/C4/DE9/Bieu_do.pdf  used on input line 37.
 (pdftex.def)             Requested size: 245.36258pt x 146.51129pt.
-<./imgs_themed/C4/DE9/Bai4.pdf, id=1386, 613.29124pt x 407.5225pt>
-File: ./imgs_themed/C4/DE9/Bai4.pdf Graphic file (type pdf)
-<use ./imgs_themed/C4/DE9/Bai4.pdf>
-Package pdftex.def Info: ./imgs_themed/C4/DE9/Bai4.pdf  used on input line 42.
+<./imgs/C4/DE9/Bai4.pdf, id=1400, 613.29124pt x 407.5225pt>
+File: ./imgs/C4/DE9/Bai4.pdf Graphic file (type pdf)
+<use ./imgs/C4/DE9/Bai4.pdf>
+Package pdftex.def Info: ./imgs/C4/DE9/Bai4.pdf  used on input line 42.
 (pdftex.def)             Requested size: 164.0pt x 108.97543pt.
- [49 <./imgs_themed/C4/DE9/Bai4.pdf> <./imgs_themed/C4/DE9/Bieu_do.pdf>]
-<./imgs_themed/C4/DE9/Bai5.pdf, id=1422, 753.81625pt x 529.98pt>
-File: ./imgs_themed/C4/DE9/Bai5.pdf Graphic file (type pdf)
-<use ./imgs_themed/C4/DE9/Bai5.pdf>
-Package pdftex.def Info: ./imgs_themed/C4/DE9/Bai5.pdf  used on input line 62.
+ [49 <./imgs/C4/DE9/Bai4.pdf> <./imgs/C4/DE9/Bieu_do.pdf>]
+<./imgs/C4/DE9/Bai5.pdf, id=1438, 753.81625pt x 529.98pt>
+File: ./imgs/C4/DE9/Bai5.pdf Graphic file (type pdf)
+<use ./imgs/C4/DE9/Bai5.pdf>
+Package pdftex.def Info: ./imgs/C4/DE9/Bai5.pdf  used on input line 62.
 (pdftex.def)             Requested size: 164.0pt x 115.30206pt.
-) [50 <./imgs_themed/C4/DE9/Bai5.pdf>] (build/main.aux)
+) (./section/DE_THAM_KHAO/DE10/DE10.tex
+<./imgs/C4/DE10/Bieu_do.pdf, id=1439, 565.11125pt x 333.245pt>
+File: ./imgs/C4/DE10/Bieu_do.pdf Graphic file (type pdf)
+<use ./imgs/C4/DE10/Bieu_do.pdf>
+Package pdftex.def Info: ./imgs/C4/DE10/Bieu_do.pdf  used on input line 38.
+(pdftex.def)             Requested size: 245.36258pt x 144.6858pt.
+ [50 <./imgs/C4/DE9/Bai5.pdf>]
+<./imgs/C4/DE10/Bai4.pdf, id=1463, 250.9375pt x 250.9375pt>
+File: ./imgs/C4/DE10/Bai4.pdf Graphic file (type pdf)
+<use ./imgs/C4/DE10/Bai4.pdf>
+Package pdftex.def Info: ./imgs/C4/DE10/Bai4.pdf  used on input line 47.
+(pdftex.def)             Requested size: 131.2005pt x 131.20808pt.
+<./imgs/C4/DE10/Bai5.pdf, id=1464, 309.155pt x 364.36125pt>
+File: ./imgs/C4/DE10/Bai5.pdf Graphic file (type pdf)
+<use ./imgs/C4/DE10/Bai5.pdf>
+Package pdftex.def Info: ./imgs/C4/DE10/Bai5.pdf  used on input line 63.
+(pdftex.def)             Requested size: 114.7995pt x 135.3008pt.
+ [51 <./imgs/C4/DE10/Bai4.pdf> <./imgs/C4/DE10/Bai5.pdf> <./imgs/C4/DE10/Bieu_do.pdf>]) [52] (build/tmp/main.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
  ***********
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: 0472792CD28C0DE473DD06A5D8C79EC4;3829.
+(rerunfilecheck)             Checksum: 0155B9862E8766EFD31E74D3FD940791;3946.
  )
 (\end occurred when \ifx on line 3 was incomplete) 
 Here is how much of TeX's memory you used:
- 45928 strings out of 467533
- 940688 string characters out of 5419495
- 2197939 words of memory out of 5000000
- 73120 multiletter control sequences out of 15000+600000
+ 46001 strings out of 467533
+ 937859 string characters out of 5419495
+ 2196957 words of memory out of 5000000
+ 73164 multiletter control sequences out of 15000+600000
  820737 words of font info for 145 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  109i,19n,147p,2129b,4475s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/mathpazo/fplmbb.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/mathpazo/fplmr.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmbx9.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmbxi10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmex10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmmi6.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmmi7.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmmi8.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmmi9.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr5.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr6.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr7.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr8.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr9.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmri10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmri7.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmri8.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmri9.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmssbo10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmssbx10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmsy6.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmsy7.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmsy8.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmsy9.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/tex-gyre/qagb.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/vntex/urwvn/uplb8v.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/urw/palatino/uplr8a.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/yhmath/yhcmex.pfb>
-Output written on build/main.pdf (52 pages, 3812051 bytes).
+Output written on build/tmp/main.pdf (54 pages, 4058585 bytes).
 PDF statistics:
- 1725 PDF objects out of 1728 (max. 8388607)
- 1318 compressed objects within 14 object streams
- 634 named destinations out of 1000 (max. 500000)
- 812 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 1799 PDF objects out of 2073 (max. 8388607)
+ 1380 compressed objects within 14 object streams
+ 659 named destinations out of 1000 (max. 500000)
+ 835 words of extra memory for PDF output out of 10000 (max. 10000000)
 
