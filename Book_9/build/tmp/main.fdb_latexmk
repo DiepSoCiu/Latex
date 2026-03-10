@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1773123189.26547 "/home/diepsociu/Latex/Book_9/main.tex" "build/tmp/main.pdf" "main" 1773123197.94989 0
+["pdflatex"] 1773137143.9696 "/home/diepsociu/Latex/Book_9/main.tex" "build/tmp/main.pdf" "main" 1773137153.10703 0
   "/home/diepsociu/Latex/Book_9/main.tex" 1773028326.24151 2196 58bd2d723a69725262b7b921d1002ab7 ""
   "/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/base/8r.enc" 1165713224 4850 80dc9bab7f31fb78a000ccfed0e27cab ""
   "/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-mathex.enc" 1202520719 3486 c7eadf5dcc57b3b2d11736679f6636ba ""
@@ -415,9 +415,9 @@
   "/usr/local/texlive/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map" 1771257370 5541377 824b1e5beafd2ebda40585373b35bb6b ""
   "/usr/local/texlive/2025/texmf-var/web2c/pdftex/pdflatex.fmt" 1771257430 3636400 9e103c9eab3f1efa4995b721e245c9b2 ""
   "/usr/local/texlive/2025/texmf.cnf" 1771257366.2616 455 5b996dcaa0eb4ef14a83b026bc0a008c ""
-  "build/tmp/main.aux" 1773123197.8057 26102 4cb3267923c328f5faa6cafd33689c95 "pdflatex"
-  "build/tmp/main.out" 1773123197.8077 4063 10b69de53323a4e7ae3c06f914e74bbe "pdflatex"
-  "build/tmp/main.toc" 1773123197.8077 3524 49c8f41426e60184d2f9215f0dd242b2 "pdflatex"
+  "build/tmp/main.aux" 1773137152.94267 26102 4cb3267923c328f5faa6cafd33689c95 "pdflatex"
+  "build/tmp/main.out" 1773137152.94467 4063 10b69de53323a4e7ae3c06f914e74bbe "pdflatex"
+  "build/tmp/main.toc" 1773137152.94467 3524 49c8f41426e60184d2f9215f0dd242b2 "pdflatex"
   "customcommand.tex" 1771739728.37722 1089 bbe4743d6a074420e2568895f5fd46af ""
   "imgs/C1/1-2/Do_thi_ham_so_bac_2a.pdf" 1772098494.08116 49573 94bc0d97a7a44cce48164f0434050fc2 ""
   "imgs/C1/1-2/Do_thi_ham_so_bac_2b.pdf" 1772098494.11716 49533 eaf2917758665e8ad92df4c6f5f1f757 ""
@@ -531,7 +531,7 @@
   "section/DE_THAM_KHAO/DE10/DE10.tex" 1773046857.30166 4961 fe57dd8d8dba31cea12744f3cb3cc41f ""
   "section/DE_THAM_KHAO/DE11/DE11.tex" 1773123189.14253 6630 3d948900dddaf7bb73925e3e9c20da62 ""
   "section/DE_THAM_KHAO/DE2/DE2.tex" 1772441227.44245 5359 b58c40f8da533acc6915fd891bb06146 ""
-  "section/DE_THAM_KHAO/DE3/DE3.tex" 1772214941.68481 4778 e31c532976ead91388d586ec2faa6f1a ""
+  "section/DE_THAM_KHAO/DE3/DE3.tex" 1773137143.78179 4778 3e7b01c3a0c011e88a6ee1995d7cf688 ""
   "section/DE_THAM_KHAO/DE4/DE4.tex" 1772214941.68481 4799 13c51ca16b6d3302a2b7d7ba3b078834 ""
   "section/DE_THAM_KHAO/DE5/DE5.tex" 1772214941.68481 4819 6629f29aa6b52a94eba1b0113c53197d ""
   "section/DE_THAM_KHAO/DE6/DE6.tex" 1772430824.48673 6204 8c9c5070d88aeafe8d504bd29c844b42 ""
